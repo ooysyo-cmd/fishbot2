@@ -1,0 +1,43 @@
+# ROS2 编译生成文件
+build/
+install/
+log/
+build-*/
+
+# ROS2 开发环境文件
+*.pyc
+__pycache__/
+*.so
+*.dylib
+
+# IDE 文件
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+# PlatformIO 编译文件
+.pio/
+.pioenvs/
+.piolibdeps/
+
+# 构建产物
+*.elf
+*.hex
+*.bin
+*.o
+# 系统文件
+.DS_Store
+Thumbs.db
+
+# 临时文件
+*.tmp
+*.temp
+
+# 日志文件
+*.log
+
+# 环境配置文件（包含敏感信息）
+.env
+*.env.local
+secrets.json
